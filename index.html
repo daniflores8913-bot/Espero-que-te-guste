@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Secure Love Connection</title>
+
+<style>
+body {
+  background: linear-gradient(180deg, #0b0014, #14001f);
+  color: #ff9acb;
+  font-family: monospace;
+  font-size: 18px;
+}
+
+#terminal {
+  white-space: pre-line;
+}
+
+.cursor {
+  display: inline-block;
+  width: 10px;
+  color: #ff5fa2;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* Detalles románticos */
+.highlight {
+  color: #ffd1e8;
+}
+</style>
+</head>
+
+<body>
+
+<div id="terminal"></div><span class="cursor">█</span>
+
+<script>
+const lines = [
+  "root@kali:~# initializing secure connection...",
+  "",
+  "Searching for user: Yasir",
+  "[✔] User found",
+  "[✔] Connection stable",
+  "",
+  "Analyzing emotional packets...",
+  "No threats detected",
+  "",
+  "root@kali:~# decrypt feelings --target=Yasir",
+  "",
+  "Decrypting...",
+  "█████████████ 100%",
+  "",
+  "Access granted ❤️",
+  "",
+  ">>> PRIVATE MESSAGE:",
+  "",
+  "Yasir,",
+  "",
+  "sabes que eres una persona maravillosa,",
+  "encantadora y sobre todo",
+  "una persona de buen corazón.",
+  "",
+  "Tu forma de ser,",
+  "tu manera de tratar a los demás",
+  "y los pequeños detalles que tienes",
+  "hacen que cada día",
+  "me enamore un poco más de ti.",
+  "",
+  "Contigo todo se siente más tranquilo,",
+  "más bonito, más real.",
+  "",
+  "No es un error del sistema,",
+  "no es coincidencia",
+  "ni una simple línea de código.",
+  "",
+  "Es algo que siento de verdad ❤️",
+  "",
+  "Y por eso hoy,",
+  "con todo mi corazón,",
+  "quiero preguntarte:",
+  "",
+  "¿Quieres ser mi novia? 💕"
+];
+
+let i = 0;
+const terminal = document.getElementById("terminal");
+
+function typeLine() {
+  if (i < lines.length) {
+    terminal.innerHTML += lines[i] + "\n";
+    i++;
+    setTimeout(typeLine, 950);
+  }
+}
+
+typeLine();
+</script>
+
+</body>
+</html>
